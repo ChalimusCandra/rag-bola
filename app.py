@@ -135,9 +135,11 @@ with st.sidebar:
         "Ceritakan tentang Piala Dunia",
     ]
 
+    def set_question(q):
+        st.session_state["question_input"] = q
+
     for q in example_questions:
-        if st.button(q, use_container_width=True, key=f"ex_{q}"):
-            st.session_state["pending_question"] = q
+        st.button(q, use_container_width=True, key=f"ex_{q}", on_click=set_question, args=(q,))
 
     st.divider()
 
@@ -260,11 +262,10 @@ with tab_query:
     # Input pertanyaan
     st.markdown("### Masukkan Pertanyaan")
 
-    # Ambil pertanyaan dari tombol contoh jika ada
-    default_question = st.session_state.pop("pending_question", "")
+    # Input pertanyaan (tersambung dengan session_state via key)
     question = st.text_input(
         "Ketik pertanyaan tentang sepak bola:",
-        value=default_question,
+        key="question_input",
         placeholder="Contoh: Apa itu offside?",
         label_visibility="collapsed"
     )

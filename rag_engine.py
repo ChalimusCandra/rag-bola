@@ -1,23 +1,3 @@
-"""
-BolaPedia - RAG Engine (Edukatif & Transparan)
-================================================
-Modul inti RAG yang memproses setiap langkah secara transparan.
-Setiap langkah mengembalikan informasi detail (input, output, waktu, penjelasan)
-agar bisa ditampilkan di UI Streamlit untuk pembelajaran.
-
-TIDAK menggunakan LangChain RetrievalQA (terlalu "kotak hitam").
-Semua langkah ditulis manual agar setiap proses bisa diamati.
-
-Penggunaan:
-    from rag_engine import RAGEngine
-    
-    engine = RAGEngine()
-    engine.initialize()
-    
-    build_results = engine.build_vectorstore()
-    query_results = engine.query("Siapa Erling Haaland?", top_k=3)
-"""
-
 import os
 import sys
 import time
@@ -279,8 +259,14 @@ class RAGEngine:
         start = time.time()
 
         # Hapus vector store lama jika ada
-        if os.path.exists(VECTORSTORE_DIR):
-            shutil.rmtree(VECTORSTORE_DIR)
+        try:
+            if getattr(self, "vectorstore", None) is not None:
+                self.vectorstore.delete_collection()
+                self.vectorstore = None
+            if os.path.exists(VECTORSTORE_DIR):
+                shutil.rmtree(VECTORSTORE_DIR, ignore_errors=True)
+        except Exception as e:
+            print(f"Warning: Gagal menghapus folder secara total (Windows lock): {e}")
 
         self.vectorstore = Chroma.from_documents(
             documents=chunks,
