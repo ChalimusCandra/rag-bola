@@ -1,0 +1,77 @@
+Aturan Dasar dan Istilah Sepak Bola
+
+========================================
+1. Informasi Umum Pertandingan
+========================================
+Sepak bola dimainkan oleh dua tim, masing-masing terdiri dari 11 pemain (10 pemain lapangan + 1 penjaga gawang).
+Satu pertandingan berlangsung selama 2 babak, masing-masing 45 menit, dengan jeda istirahat 15 menit di antara babak.
+Wasit dapat menambahkan waktu tambahan (injury time / stoppage time) di akhir setiap babak untuk mengganti waktu yang hilang akibat pergantian pemain, cedera, atau insiden lain.
+Jika pertandingan berakhir imbang dan membutuhkan pemenang (misalnya di babak gugur), pertandingan dilanjutkan ke perpanjangan waktu (extra time) 2x15 menit, dan jika masih imbang, dilanjutkan dengan adu penalti.
+Ukuran lapangan standar internasional: panjang 100-110 meter, lebar 64-75 meter.
+Bola pertandingan resmi memiliki keliling 68-70 cm dan berat 410-450 gram.
+
+========================================
+2. Offside
+========================================
+Seorang pemain berada dalam posisi offside jika, pada saat bola dimainkan oleh rekan setimnya, ia berada lebih dekat ke garis gawang lawan dibandingkan bola dan pemain lawan kedua terakhir (biasanya pemain bertahan terakhir selain kiper).
+Pemain tidak dianggap offside jika berada di area sendiri (setengah lapangan sendiri) saat bola dimainkan.
+Pemain tidak dapat dinyatakan offside langsung dari lemparan ke dalam (throw-in), tendangan sudut (corner kick), atau gawang (goal kick).
+Pelanggaran offside hanya ditegakkan jika pemain yang berada di posisi offside terlibat aktif dalam permainan, seperti menerima bola, mengganggu lawan, atau memperoleh keuntungan dari posisi tersebut.
+Sejak beberapa tahun terakhir, banyak liga top dunia (seperti Premier League, La Liga, dan kompetisi UEFA) menggunakan teknologi Video Assistant Referee (VAR) dan semi-automated offside technology untuk membantu wasit menentukan keputusan offside secara lebih akurat.
+
+========================================
+3. Kartu Kuning dan Kartu Merah
+========================================
+Kartu kuning diberikan wasit sebagai peringatan atas pelanggaran yang tergolong tidak fair play, seperti pelanggaran keras, unsporting behavior, protes berlebihan, atau sengaja memperlambat permainan.
+Kartu merah diberikan sebagai hukuman atas pelanggaran serius, seperti tekel berbahaya, kekerasan, meraih kartu kuning kedua dalam satu pertandingan, atau menggagalkan peluang gol lawan secara tidak sah (professional foul).
+Pemain yang menerima kartu merah harus meninggalkan lapangan dan timnya bermain dengan satu pemain lebih sedikit hingga akhir pertandingan (tidak dapat digantikan pemain lain).
+Akumulasi kartu kuning dalam beberapa pertandingan (tergantung regulasi kompetisi) dapat mengakibatkan pemain terkena skorsing otomatis pada pertandingan berikutnya.
+
+========================================
+4. Handball (Pelanggaran Tangan)
+========================================
+Handball terjadi ketika seorang pemain (selain kiper di area penaltinya sendiri) menyentuh bola secara sengaja dengan tangan atau lengan.
+Sentuhan tangan/lengan yang tidak disengaja umumnya tidak dianggap pelanggaran, kecuali membuat posisi tubuh pemain menjadi tidak wajar sehingga tubuhnya menjadi lebih besar (unnatural position), atau bola langsung menghasilkan gol/peluang mencetak gol.
+Jika handball terjadi di dalam kotak penalti tim bertahan, wasit dapat memberikan hukuman tendangan penalti kepada tim lawan.
+
+========================================
+5. Jenis-Jenis Tendangan dan Situasi Bola Mati
+========================================
+Tendangan bebas (free kick): diberikan kepada tim yang dilanggar; bisa langsung (direct) atau tidak langsung (indirect), tergantung jenis pelanggarannya.
+Tendangan penalti (penalty kick): diberikan jika terjadi pelanggaran di dalam kotak penalti tim bertahan, dieksekusi dari titik penalti (11 meter dari garis gawang) berhadapan satu lawan satu dengan kiper.
+Tendangan sudut (corner kick): diberikan kepada tim menyerang jika bola terakhir disentuh pemain bertahan sebelum keluar melewati garis gawang.
+Tendangan gawang (goal kick): diberikan kepada tim bertahan jika bola terakhir disentuh pemain menyerang sebelum keluar melewati garis gawang.
+Lemparan ke dalam (throw-in): dilakukan ketika bola keluar melewati garis samping lapangan (touchline), dieksekusi dengan kedua tangan dari atas kepala.
+
+========================================
+6. Istilah Populer dalam Sepak Bola
+========================================
+
+Istilah: Clean sheet, Penjelasan: Kondisi ketika tim atau kiper tidak kebobolan gol sepanjang pertandingan.
+Istilah: Hat-trick, Penjelasan: Pencapaian seorang pemain mencetak tiga gol dalam satu pertandingan.
+Istilah: Brace, Penjelasan: Pencapaian seorang pemain mencetak dua gol dalam satu pertandingan.
+Istilah: Assist, Penjelasan: Umpan terakhir yang secara langsung menghasilkan gol.
+Istilah: Tiki-taka, Penjelasan: Gaya bermain berbasis operan pendek, penguasaan bola tinggi, dan pergerakan tanpa bola yang intensif, dipopulerkan oleh FC Barcelona dan Timnas Spanyol.
+Istilah: Gegenpressing, Penjelasan: Strategi menekan lawan secara agresif segera setelah kehilangan bola, dipopulerkan oleh Jurgen Klopp.
+Istilah: Catenaccio, Penjelasan: Gaya bertahan sangat rapat khas sepak bola Italia era klasik.
+Istilah: Nutmeg (mengolongkan), Penjelasan: Aksi individu melewati bola di antara kedua kaki lawan.
+Istilah: Man of the Match, Penjelasan: Penghargaan untuk pemain terbaik dalam satu pertandingan.
+Istilah: Derby, Penjelasan: Pertandingan antara dua klub yang memiliki rivalitas kuat, biasanya berasal dari kota/wilayah yang sama.
+Istilah: Aggregate score, Penjelasan: Total gabungan skor dari dua leg pertandingan (kandang dan tandang) dalam format home-away.
+Istilah: Away goals, Penjelasan: Aturan yang memberi keunggulan kepada tim yang mencetak gol lebih banyak di kandang lawan pada sistem dua leg (kini sudah tidak digunakan di banyak kompetisi UEFA).
+
+
+========================================
+7. Posisi Pemain
+========================================
+Kiper (Goalkeeper/GK): satu-satunya pemain yang boleh menyentuh bola dengan tangan, namun hanya di dalam kotak penaltinya sendiri.
+Bek (Defender): bertugas menjaga pertahanan, terbagi menjadi bek tengah (center-back) dan bek sayap (full-back/wing-back).
+Gelandang (Midfielder): menghubungkan lini pertahanan dan lini serang, terbagi menjadi gelandang bertahan (defensive midfielder), gelandang tengah (central midfielder), dan gelandang serang (attacking midfielder).
+Penyerang (Forward/Striker): bertugas mencetak gol, terbagi menjadi penyerang tengah (center-forward) dan penyerang sayap (winger).
+
+========================================
+8. Sistem Kompetisi
+========================================
+Liga (round-robin): setiap tim bertanding melawan seluruh tim lain, poin diakumulasikan sepanjang musim untuk menentukan juara (menang = 3 poin, seri = 1 poin, kalah = 0 poin).
+Sistem gugur (knockout): tim yang kalah langsung tersingkir, umum digunakan di ajang seperti Piala Dunia (fase knockout), Piala FA, atau Liga Champions (fase knockout).
+Format grup lalu knockout: kombinasi keduanya, misalnya fase grup Piala Dunia yang dilanjutkan babak gugur.

@@ -1,0 +1,189 @@
+Profil Pemain Sepak Bola
+
+========================================
+1. Profil Pemain Terkenal
+========================================
+Bagian ini merangkum profil singkat beberapa pemain sepak bola paling berpengaruh di era modern, mencakup kewarganegaraan, posisi, klub, serta pencapaian utama sepanjang karier mereka.
+
+========================================
+Lionel Messi
+========================================
+
+Atribut: Kewarganegaraan, Keterangan: Argentina.
+Atribut: Tanggal lahir, Keterangan: 24 Juni 1987, Rosario.
+Atribut: Posisi, Keterangan: Penyerang sayap / Gelandang serang (Forward/Attacking Midfielder).
+Atribut: Klub saat ini (awal 2026), Keterangan: Inter Miami CF (Major League Soccer, Amerika Serikat).
+Atribut: Klub-klub sebelumnya, Keterangan: Barcelona (2004-2021), Paris Saint-Germain (2021-2023).
+Atribut: Gelar Ballon d'Or, Keterangan: 8 kali (2009, 2010, 2011, 2012, 2015, 2019, 2021, 2023) - rekor terbanyak sepanjang masa.
+Atribut: Prestasi utama, Keterangan: Juara Piala Dunia 2022 bersama Argentina, juara Copa America beberapa kali, juara Liga Champions UEFA 4 kali bersama Barcelona, top scorer sepanjang masa La Liga.
+
+Messi dikenal dengan gaya bermain berbasis dribel jarak pendek, visi bermain, dan akurasi tendangan bebas.
+Ia memegang rekor jumlah gol terbanyak dalam sejarah Piala Dunia (20 gol per Piala Dunia 2026) dan rekor penampilan terbanyak di ajang tersebut.
+Sejak pindah ke Inter Miami pada 2023, Messi turut membantu mempopulerkan Major League Soccer di Amerika Serikat, termasuk membawa Inter Miami juara MLS Cup.
+
+========================================
+Cristiano Ronaldo
+========================================
+
+Atribut: Kewarganegaraan, Keterangan: Portugal.
+Atribut: Tanggal lahir, Keterangan: 5 Februari 1985, Funchal, Madeira.
+Atribut: Posisi, Keterangan: Penyerang (Forward/Winger).
+Atribut: Klub saat ini (awal 2026), Keterangan: Al-Nassr FC (Liga Saudi Pro League).
+Atribut: Klub-klub sebelumnya, Keterangan: Sporting CP, Manchester United (dua periode), Real Madrid, Juventus.
+Atribut: Gelar Ballon d'Or, Keterangan: 5 kali (2008, 2013, 2014, 2016, 2017).
+Atribut: Prestasi utama, Keterangan: Juara Liga Champions UEFA 5 kali, juara Piala Eropa (Euro) 2016 bersama Portugal, pencetak gol terbanyak sepanjang masa sepak bola internasional pria.
+
+Ronaldo dikenal dengan kekuatan fisik, lompatan tinggi untuk duel udara, serta variasi tendangan keras dari luar kotak penalti.
+Ia merupakan pencetak gol terbanyak dalam sejarah Liga Champions UEFA dan sepak bola internasional pria (lebih dari 140 gol bersama Timnas Portugal).
+Sejak bergabung dengan Al-Nassr pada awal 2023, Ronaldo menjadi salah satu figur utama dalam perkembangan Liga Saudi Pro League.
+
+========================================
+Kylian Mbappe
+========================================
+
+Atribut: Kewarganegaraan, Keterangan: Prancis.
+Atribut: Tanggal lahir, Keterangan: 20 Desember 1998, Paris.
+Atribut: Posisi, Keterangan: Penyerang (Forward).
+Atribut: Klub saat ini (awal 2026), Keterangan: Real Madrid.
+Atribut: Klub-klub sebelumnya, Keterangan: AS Monaco, Paris Saint-Germain (2017-2024).
+Atribut: Gelar Ballon d'Or, Keterangan: Belum pernah juara (beberapa kali masuk peringkat 3 besar).
+Atribut: Prestasi utama, Keterangan: Juara Piala Dunia 2018 bersama Prancis, runner-up Piala Dunia 2022, pencetak hat-trick di final Piala Dunia 2022, top scorer Ligue 1 beberapa musim.
+
+Mbappe dikenal dengan kecepatan larinya yang sangat tinggi serta ketajaman dalam situasi satu lawan satu dengan kiper.
+Ia menjadi pemain termuda kedua setelah Pele yang mencetak gol di final Piala Dunia, tepatnya pada final 2018.
+Mbappe resmi bergabung dengan Real Madrid pada musim panas 2024 setelah masa kontraknya di PSG berakhir.
+
+========================================
+Erling Haaland
+========================================
+
+Atribut: Kewarganegaraan, Keterangan: Norwegia.
+Atribut: Tanggal lahir, Keterangan: 21 Juli 2000, Leeds, Inggris.
+Atribut: Posisi, Keterangan: Penyerang tengah (Center-forward / Striker).
+Atribut: Klub saat ini (awal 2026), Keterangan: Manchester City.
+Atribut: Klub-klub sebelumnya, Keterangan: Molde FK, Red Bull Salzburg, Borussia Dortmund.
+Atribut: Gelar Ballon d'Or, Keterangan: Belum pernah juara (beberapa kali masuk nominasi utama).
+Atribut: Prestasi utama, Keterangan: Juara Liga Champions UEFA 2023 bersama Manchester City, juara Premier League beberapa musim beruntun, pemegang rekor gol terbanyak dalam satu musim Premier League (36 gol musim 2022/2023 dalam format 38 pertandingan).
+
+Haaland dikenal sebagai penyerang dengan kombinasi kekuatan fisik, kecepatan, dan naluri mencetak gol di dalam kotak penalti.
+Ia mencetak 36 gol pada musim debutnya di Premier League bersama Manchester City (2022/2023), memecahkan rekor gol terbanyak dalam satu musim di era Premier League 38 pertandingan.
+Norwegia, negara asal Haaland, berhasil lolos ke putaran final Piala Dunia 2026 setelah sebelumnya absen dalam beberapa edisi.
+
+========================================
+Vinicius Junior
+========================================
+
+Atribut: Kewarganegaraan, Keterangan: Brasil.
+Atribut: Tanggal lahir, Keterangan: 12 Juli 2000, Sao Goncalo.
+Atribut: Posisi, Keterangan: Penyerang sayap (Winger).
+Atribut: Klub saat ini (awal 2026), Keterangan: Real Madrid.
+Atribut: Klub-klub sebelumnya, Keterangan: Flamengo (akademi/klub asal di Brasil).
+Atribut: Gelar Ballon d'Or, Keterangan: Belum pernah juara (runner-up Ballon d'Or 2024).
+Atribut: Prestasi utama, Keterangan: Juara Liga Champions UEFA beberapa kali bersama Real Madrid, mencetak gol kemenangan di final Liga Champions 2022.
+
+Vinicius dikenal dengan kecepatan, dribel eksplosif, serta kontribusi besar dalam skema serangan Real Madrid sejak pertengahan 2020-an.
+Ia menjadi salah satu kandidat kuat Ballon d'Or dalam beberapa tahun terakhir berkat konsistensi performanya di level klub.
+
+========================================
+Neymar Jr
+========================================
+
+Atribut: Kewarganegaraan, Keterangan: Brasil.
+Atribut: Tanggal lahir, Keterangan: 5 Februari 1992, Mogi das Cruzes.
+Atribut: Posisi, Keterangan: Gelandang serang / Penyerang sayap (Attacking Midfielder/Winger).
+Atribut: Klub saat ini (awal 2026), Keterangan: Santos FC (Brasil).
+Atribut: Klub-klub sebelumnya, Keterangan: Santos (periode pertama), Barcelona (2013-2017), Paris Saint-Germain (2017-2023), Al-Hilal (2023-2025).
+Atribut: Gelar Ballon d'Or, Keterangan: Belum pernah juara (beberapa kali masuk peringkat 3 besar, terbaik peringkat ke-2 pada 2015).
+Atribut: Prestasi utama, Keterangan: Juara Liga Champions UEFA 2015 bersama Barcelona, juara Ligue 1 lima kali bersama PSG, peraih medali emas Olimpiade 2016 bersama Timnas Brasil, top scorer sepanjang masa Timnas Brasil.
+
+Neymar dikenal dengan keterampilan dribel, kelincahan, serta kreativitas dalam menciptakan peluang bagi rekan setim.
+Ia resmi kembali ke klub masa kecilnya, Santos, pada akhir Januari 2025 setelah masa suramnya di Al-Hilal akibat cedera panjang, dengan salah satu tujuan utamanya adalah mempersiapkan diri menghadapi Piala Dunia 2026.
+Pada 2023, Neymar tercatat sebagai pencetak gol terbanyak sepanjang masa untuk Timnas Brasil, melampaui rekor legendaris Pele.
+Neymar tampil di Piala Dunia 2026 bersama Brasil, menjadikannya salah satu dari sedikit pemain Brasil yang tampil di empat edisi Piala Dunia berturut-turut (2014, 2018, 2022, 2026).
+
+========================================
+2. Daftar Peraih Ballon d'Or dari Tahun ke Tahun
+========================================
+Ballon d'Or adalah penghargaan pemain terbaik dunia yang diselenggarakan oleh majalah France Football sejak tahun 1956. Awalnya penghargaan ini hanya diberikan kepada pemain Eropa, kemudian diperluas untuk seluruh pemain dunia sejak tahun 2007. Tidak ada seremoni pada tahun 2020 akibat pandemi COVID-19.
+
+Tahun: 1956, Pemenang: Stanley Matthews, Negara: Inggris.
+Tahun: 1957, Pemenang: Alfredo Di Stefano, Negara: Spanyol.
+Tahun: 1958, Pemenang: Raymond Kopa, Negara: Prancis.
+Tahun: 1959, Pemenang: Alfredo Di Stefano, Negara: Spanyol.
+Tahun: 1960, Pemenang: Luis Suarez, Negara: Spanyol.
+Tahun: 1961, Pemenang: Omar Sivori, Negara: Italia.
+Tahun: 1962, Pemenang: Josef Masopust, Negara: Cekoslovakia.
+Tahun: 1963, Pemenang: Lev Yashin, Negara: Uni Soviet.
+Tahun: 1964, Pemenang: Denis Law, Negara: Skotlandia.
+Tahun: 1965, Pemenang: Eusebio, Negara: Portugal.
+Tahun: 1966, Pemenang: Bobby Charlton, Negara: Inggris.
+Tahun: 1967, Pemenang: Florian Albert, Negara: Hungaria.
+Tahun: 1968, Pemenang: George Best, Negara: Irlandia Utara.
+Tahun: 1969, Pemenang: Gianni Rivera, Negara: Italia.
+Tahun: 1970, Pemenang: Gerd Mueller, Negara: Jerman Barat.
+Tahun: 1971, Pemenang: Johan Cruyff, Negara: Belanda.
+Tahun: 1972, Pemenang: Franz Beckenbauer, Negara: Jerman Barat.
+Tahun: 1973, Pemenang: Johan Cruyff, Negara: Belanda.
+Tahun: 1974, Pemenang: Johan Cruyff, Negara: Belanda.
+Tahun: 1975, Pemenang: Oleg Blokhin, Negara: Uni Soviet.
+Tahun: 1976, Pemenang: Franz Beckenbauer, Negara: Jerman Barat.
+Tahun: 1977, Pemenang: Allan Simonsen, Negara: Denmark.
+Tahun: 1978, Pemenang: Kevin Keegan, Negara: Inggris.
+Tahun: 1979, Pemenang: Kevin Keegan, Negara: Inggris.
+Tahun: 1980, Pemenang: Karl-Heinz Rummenigge, Negara: Jerman Barat.
+Tahun: 1981, Pemenang: Karl-Heinz Rummenigge, Negara: Jerman Barat.
+Tahun: 1982, Pemenang: Paolo Rossi, Negara: Italia.
+Tahun: 1983, Pemenang: Michel Platini, Negara: Prancis.
+Tahun: 1984, Pemenang: Michel Platini, Negara: Prancis.
+Tahun: 1985, Pemenang: Michel Platini, Negara: Prancis.
+Tahun: 1986, Pemenang: Igor Belanov, Negara: Uni Soviet.
+Tahun: 1987, Pemenang: Ruud Gullit, Negara: Belanda.
+Tahun: 1988, Pemenang: Marco van Basten, Negara: Belanda.
+Tahun: 1989, Pemenang: Marco van Basten, Negara: Belanda.
+Tahun: 1990, Pemenang: Lothar Matthaus, Negara: Jerman.
+Tahun: 1991, Pemenang: Jean-Pierre Papin, Negara: Prancis.
+Tahun: 1992, Pemenang: Marco van Basten, Negara: Belanda.
+Tahun: 1993, Pemenang: Roberto Baggio, Negara: Italia.
+Tahun: 1994, Pemenang: Hristo Stoichkov, Negara: Bulgaria.
+Tahun: 1995, Pemenang: George Weah, Negara: Liberia.
+Tahun: 1996, Pemenang: Matthias Sammer, Negara: Jerman.
+Tahun: 1997, Pemenang: Ronaldo, Negara: Brasil.
+Tahun: 1998, Pemenang: Zinedine Zidane, Negara: Prancis.
+Tahun: 1999, Pemenang: Rivaldo, Negara: Brasil.
+Tahun: 2000, Pemenang: Luis Figo, Negara: Portugal.
+Tahun: 2001, Pemenang: Michael Owen, Negara: Inggris.
+Tahun: 2002, Pemenang: Ronaldo, Negara: Brasil.
+Tahun: 2003, Pemenang: Pavel Nedved, Negara: Republik Ceko.
+Tahun: 2004, Pemenang: Andriy Shevchenko, Negara: Ukraina.
+Tahun: 2005, Pemenang: Ronaldinho, Negara: Brasil.
+Tahun: 2006, Pemenang: Fabio Cannavaro, Negara: Italia.
+Tahun: 2007, Pemenang: Kaka, Negara: Brasil.
+Tahun: 2008, Pemenang: Cristiano Ronaldo, Negara: Portugal.
+Tahun: 2009, Pemenang: Lionel Messi, Negara: Argentina.
+Tahun: 2010, Pemenang: Lionel Messi, Negara: Argentina.
+Tahun: 2011, Pemenang: Lionel Messi, Negara: Argentina.
+Tahun: 2012, Pemenang: Lionel Messi, Negara: Argentina.
+Tahun: 2013, Pemenang: Cristiano Ronaldo, Negara: Portugal.
+Tahun: 2014, Pemenang: Cristiano Ronaldo, Negara: Portugal.
+Tahun: 2015, Pemenang: Lionel Messi, Negara: Argentina.
+Tahun: 2016, Pemenang: Cristiano Ronaldo, Negara: Portugal.
+Tahun: 2017, Pemenang: Cristiano Ronaldo, Negara: Portugal.
+Tahun: 2018, Pemenang: Luka Modric, Negara: Kroasia.
+Tahun: 2019, Pemenang: Lionel Messi, Negara: Argentina.
+Tahun: 2020, Pemenang: (tidak digelar - pandemi COVID-19), Negara: -.
+Tahun: 2021, Pemenang: Lionel Messi, Negara: Argentina.
+Tahun: 2022, Pemenang: Karim Benzema, Negara: Prancis.
+Tahun: 2023, Pemenang: Lionel Messi, Negara: Argentina.
+Tahun: 2024, Pemenang: Rodri, Negara: Spanyol.
+Tahun: 2025, Pemenang: Ousmane Dembele, Negara: Prancis.
+
+
+========================================
+4. Rekapitulasi Peraih Ballon d'Or Terbanyak
+========================================
+
+Pemain: Lionel Messi (Argentina), Jumlah Gelar: 8, Tahun Perolehan: 2009, 2010, 2011, 2012, 2015, 2019, 2021, 2023.
+Pemain: Cristiano Ronaldo (Portugal), Jumlah Gelar: 5, Tahun Perolehan: 2008, 2013, 2014, 2016, 2017.
+Pemain: Michel Platini (Prancis), Jumlah Gelar: 3, Tahun Perolehan: 1983, 1984, 1985.
+Pemain: Johan Cruyff (Belanda), Jumlah Gelar: 3, Tahun Perolehan: 1971, 1973, 1974.
+Pemain: Marco van Basten (Belanda), Jumlah Gelar: 3, Tahun Perolehan: 1988, 1989, 1992.
